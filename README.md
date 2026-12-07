@@ -1,4 +1,4 @@
-# DineOps - Restaurant Management System
+# DineOps - Restaurant Management System 
 
 ## 📋 Project Overview 
 
