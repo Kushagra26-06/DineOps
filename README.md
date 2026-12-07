@@ -1,6 +1,6 @@
 # DineOps - Restaurant Management System
 
-## 📋 Project Overview
+## 📋 Project Overview 
 
 DineOps is a comprehensive Android-based restaurant management system that streamlines restaurant operations through multiple user roles. The application provides role-based access control, real-time inventory management, order tracking, and business analytics.
 
